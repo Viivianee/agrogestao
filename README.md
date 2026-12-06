@@ -54,6 +54,14 @@ Projeto Extensionista
 
 Organização parceira:Fazenda Invernadinha.
 
+Acesso ao sistema publicado
+
+O sistema AgroGestão está disponível publicamente pelo GitHub Pages.
+
+Link para acessar: https://viivianee.github.io/agrogestao/sistema/
+
+A aplicação pode ser acessada diretamente pelo navegador, sem necessidade de instalação.
+
 Nome do sistema:AgroGestão.
 
 Frase:Gestão inteligente para o campo.
